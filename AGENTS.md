@@ -10,12 +10,12 @@ spec의 OED와 공개 platform OCI image를 사용하고 manager가 adapter를 �
 
 1. 이 파일, README, 현재 task의 명세와 선행 작업 evidence를 읽는다. 운영 접근권한이 있으면 operations의 구현 roadmap 및 contracts/security/quality 기준도 확인한다.
 2. `git status --short`, remote와 현재 브랜치를 확인한다. 다른 작업자의 변경을 보존하고 `codex/<작업명>`에서 작업한다.
-3. T10-01 → T10-02 → T10-03.
+3. T10-01 → T10-02 → T10-03은 과거 작업 순서다. 현재 작업은 배정된 이슈와 승인된 담당자 인계를 따른다.
 4. 계약 변경은 version·호환성·consumer 영향과 migration 방법을 기록한다. operations/state.json의 상태 변경은 총괄 담당자와 조정한다.
 
 ## 공개·보안 경계
 
-이 저장소는 공개 후보이며 현재 GitHub에서는 비공개다. operations 및 Capture 저장소는 빌드·설치·CI 의존성이 될 수 없다. private submodule, private package와 secret을 필수 조건으로 추가하지 않는다. 현재 프로젝트 소유 자료는 README와 LICENSE의 Apache-2.0 범위를 따른다. 공개 전환과 향후 라이선스 변경은 별도 기록과 검토 후 수행한다.
+이 저장소는 GitHub에서 공개되어 있다. operations 및 Capture 저장소는 빌드·설치·CI 의존성이 될 수 없다. private submodule, private package와 secret을 필수 조건으로 추가하지 않는다. 현재 프로젝트 소유 자료는 README와 LICENSE의 Apache-2.0 범위를 따른다. 향후 라이선스 변경은 별도 기록과 검토 후 수행한다.
 
 인증은 OS credential store 또는 환경별 secret store로 관리한다. 토큰, signing key, 원본 작품·사진·개인정보는 Git이나 로그에 기록하지 않는다. fixture는 synthetic 또는 재배포 권리를 확인한 자료를 사용한다. 실제 데이터 삭제·운영 변경은 복구를 검증한 가역적 방식만 사용한다. 신규 유료 서비스는 비용 확인과 전체 월 10,000원 예산 통제가 필요하며, 이 준비 단계에서는 사용하지 않는다.
 
