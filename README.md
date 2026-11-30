@@ -31,9 +31,9 @@ spec의 OED와 공개 platform OCI image를 사용하고 manager가 adapter를 �
 
 ## 구현 순서
 
-T10-01 → T10-02 → T10-03.
+T10-01 → T10-02 → T10-03은 과거 작업 순서입니다. 현재 작업은 배정된 이슈와 승인된 담당자 인계를 따릅니다.
 
-T00-02에서 toolchain·지원 환경·build/lint/typecheck/test 명령을 확정하고 실제 설정을 추가한다. 이후 task마다 코드·오류 검사·사용법과 검증 증거를 함께 작성한다. secret-free dry-run/plan, 건강 상태 검사, 재실행, 실패한 migration과 rollback, provider 없이 Generic SSH 흐름을 검증한다.
+기존 T00-02 준비 계획과 별개로 현재 명령은 아래에 기록합니다. 각 작업에는 해당 코드·오류 검사·사용법과 검증 증거를 함께 작성합니다. 관련 변경은 secret-free dry-run/plan, 건강 상태 검사, 재실행, 실패한 migration과 rollback, provider 없이 Generic SSH 흐름을 검증합니다.
 
 진단 검사: `npm test`. 문서 검사는 `git diff --check`를 사용합니다. 진단은 Docker CLI 읽기 명령만 실행하며 제품 설치·업데이트 또는 credential 조회는 수행하지 않습니다.
 
